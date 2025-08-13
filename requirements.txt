@@ -1,0 +1,12 @@
+PyMuPDF
+ipykernel
+langchain_core
+transformers
+torch
+langchain
+langchain_community
+langchain_groq
+numpy
+scikit-learn
+Pillow
+dotenv
